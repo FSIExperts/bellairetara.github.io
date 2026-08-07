@@ -1,6 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<script>
+/* The Tara — seasonal palette. Auto-rotates by the calendar; add ?season=summer|autumn|winter|spring to preview any season. */
+(function(){var m=new Date().getMonth();
+var byMonth=['winter','winter','spring','spring','spring','summer','summer','summer','autumn','autumn','autumn','winter'];
+var q=new URLSearchParams(location.search).get('season');
+document.documentElement.setAttribute('data-season',(q||byMonth[m]));})();
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Tara — Historic Riverfront Home · Bellaire, Michigan</title>
@@ -55,6 +62,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet">
 <style>
 :root{--forest:#1a2e1e;--forest-mid:#253828;--forest-light:#3a5c42;--cream:#f5f0e8;--cream-dark:#ede6d6;--brass:#b8976a;--brass-light:#d4b48a;--river-light:#7ab0c2;--text-dark:#1a1a14;--text-mid:#4a4a3a;--text-light:#6a6a5a}
+/* ── SEASONAL PALETTES (OSMM 2026-08-07, DD request). Same var names, swapped by data-season. Tune the hexes to taste. ── */
+:root[data-season="summer"]{--forest:#1e4a37;--forest-mid:#2a6349;--forest-light:#409070;--cream:#f6f5ef;--cream-dark:#e5ede9;--brass:#3d8ea3;--brass-light:#7ab0c2;--river-light:#3d8ea3}
+:root[data-season="autumn"]{--forest:#2c3618;--forest-mid:#3c4826;--forest-light:#5c6a38;--cream:#f4ecda;--cream-dark:#e8dcc2;--brass:#c07a26;--brass-light:#d8a044}
+:root[data-season="winter"]{--forest:#16241b;--forest-mid:#20342a;--forest-light:#3a5548;--cream:#f8f8f6;--cream-dark:#ececea;--brass:#8792a0;--brass-light:#aab6c2;--river-light:#8792a0}
+:root[data-season="spring"]{--forest:#2f6b3f;--forest-mid:#3c7d4d;--forest-light:#5aa06a;--cream:#f6f5ee;--cream-dark:#e9e6dc;--brass:#c9a24a;--brass-light:#dcc074}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'Josefin Sans',sans-serif;font-size:15px;background:var(--cream);color:var(--text-dark);overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -80,7 +92,7 @@ nav.scrolled{background:rgba(26,46,30,.97);padding:14px 52px;box-shadow:0 2px 24
 
 /* HERO */
 .hero{height:100vh;min-height:620px;position:relative;display:flex;align-items:flex-end;overflow:hidden;background:var(--forest)}
-.hero-bg{position:absolute;inset:0;background:linear-gradient(165deg,rgba(26,46,30,.05) 0%,rgba(26,46,30,.55) 50%,rgba(26,46,30,.93) 100%),url('https://a0.muscache.com/im/pictures/d69a25c3-50a6-442b-9b66-28bc9977c78c.jpg?im_w=1440') center/cover no-repeat;animation:heroZ 18s ease-out forwards}
+.hero-bg{position:absolute;inset:0;background:linear-gradient(165deg,rgba(26,46,30,.05) 0%,rgba(26,46,30,.55) 50%,rgba(26,46,30,.93) 100%),url('Riverfront1.jpg') center 55%/cover no-repeat}
 @keyframes heroZ{from{transform:scale(1.06)}to{transform:scale(1)}}
 .hero-content{position:relative;z-index:2;padding:0 72px 88px;max-width:840px}
 .hero-eyebrow{font-size:13px;font-weight:400;letter-spacing:.32em;text-transform:uppercase;color:#e8d5b0;margin-bottom:20px;opacity:0;animation:fUp .8s ease .3s forwards;text-shadow:0 1px 6px rgba(0,0,0,.6)}
@@ -655,7 +667,7 @@ footer{background:#111209;padding:64px 68px 40px}
           <ul style="list-style:none;font-size:13px;font-weight:300;color:rgba(245,240,232,.75);line-height:2.2;letter-spacing:.04em">
             <li>🛶 &nbsp;Kayaks & paddleboards — included</li>
             <li>⛵ &nbsp;Pontoon rental — ask us about rates</li>
-            <li>🏖 &nbsp;Torch Lake sandbar — 10 min by boat</li>
+            <li>🏖 &nbsp;Torch Lake sandbar — down the Chain of Lakes</li>
             <li>🎣 &nbsp;Fishing from the dock or the boat</li>
             <li>🌅 &nbsp;Sunset cruises up the river</li>
           </ul>
