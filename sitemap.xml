@@ -16,6 +16,31 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://bellairetara.com/visitors.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bellairetara.com/boating.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bellairetara.com/downtown.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bellairetara.com/canoeing-kayaking.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://bellairetara.com/biking.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://bellairetara.com/contest.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.4</priority>

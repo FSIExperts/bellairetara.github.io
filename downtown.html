@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Downtown Bellaire Guide — The Tara · Bellaire, Michigan</title>
+<meta name="description" content="A guest guide to downtown Bellaire, Michigan: Short's Brewing, Mammoth Distilling, Bee Well Cider, dining, shops, and the Antrim County Courthouse Square — a 7-minute walk from The Tara.">
+<meta property="og:title" content="Downtown Bellaire Guide — The Tara · Bellaire, Michigan">
+<meta property="og:description" content="Short's Brewing, Mammoth Distilling, Bee Well Cider, dining, shops, and Courthouse Square — a 7-minute walk from The Tara.">
+<meta property="og:image" content="https://bellairetara.com/og-image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bellairetara.com/downtown.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a2e1e">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="canonical" href="https://bellairetara.com/downtown.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1a2e1e;--cream:#f5f0e8;--cream-dark:#ede6d6;--brass:#b8976a;--brass-light:#d4b48a;--text-dark:#1a1a14;--text-mid:#4a4a3a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Josefin Sans',sans-serif;background:var(--cream);color:var(--text-dark);-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{background:var(--forest);padding:18px 52px;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:500;color:var(--cream);letter-spacing:.12em;text-decoration:none}
+.nav-logo span{color:var(--brass-light)}
+.nav-back{font-size:11px;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,240,232,.75);text-decoration:none;display:flex;align-items:center;gap:8px;transition:color .2s}
+.nav-back:hover{color:var(--brass-light)}
+
+/* HERO */
+.page-hero{background:var(--forest);padding:72px 72px 60px;position:relative;overflow:hidden}
+.page-hero::before{content:'Downtown Bellaire';position:absolute;top:-20px;right:-40px;font-family:'Cormorant Garamond',serif;font-size:140px;font-weight:300;color:rgba(184,151,106,.04);line-height:1;pointer-events:none;white-space:nowrap}
+.hero-label{font-size:10px;font-weight:400;letter-spacing:.4em;text-transform:uppercase;color:var(--brass);margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.hero-label::after{content:'';display:block;width:34px;height:1px;background:var(--brass)}
+.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,6vw,80px);font-weight:300;color:var(--cream);line-height:1;margin-bottom:20px}
+.hero-title em{font-style:italic;color:var(--brass-light)}
+.hero-sub{font-size:14px;font-weight:300;color:rgba(245,240,232,.75);max-width:560px;line-height:1.9;letter-spacing:.04em}
+
+/* MAIN CONTENT */
+.content{max-width:1200px;margin:0 auto;padding:72px 52px}
+
+/* INTRO (no photo) */
+.intro-block{max-width:820px;margin:0 auto 48px;text-align:center}
+.intro-title{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;line-height:1.2;color:var(--text-dark);margin-bottom:16px}
+.intro-title em{font-style:italic;color:#3a5c42}
+.intro-body{font-size:14px;font-weight:300;line-height:1.9;color:var(--text-mid)}
+
+/* STAT STRIP */
+.stat-strip{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:var(--brass);margin-bottom:80px}
+.stat-cell{background:var(--cream-dark);padding:32px 20px;text-align:center}
+.stat-n{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:300;color:var(--text-dark)}
+.stat-l{font-size:10px;font-weight:300;letter-spacing:.08em;color:var(--text-mid);margin-top:4px}
+
+/* SPOT GRID */
+.spot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2px;margin-bottom:72px}
+.spot-cat{background:white;padding:32px 28px;border-top:3px solid var(--brass)}
+.spot-cat-title{font-size:10px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:16px}
+.spot-cat h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:300;color:var(--text-dark);margin-bottom:14px;line-height:1.3}
+.spot-list{list-style:none;font-size:13px;font-weight:300;color:var(--text-mid);line-height:2.2;letter-spacing:.03em}
+.spot-list li::before{content:'→ ';color:var(--brass);font-size:11px}
+
+/* CALLOUT */
+.print-callout{background:var(--forest);padding:52px 60px;display:flex;justify-content:space-between;align-items:center;gap:40px;margin-bottom:72px}
+.print-text h3{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:var(--cream);margin-bottom:10px}
+.print-text p{font-size:13px;font-weight:300;color:rgba(245,240,232,.72);line-height:1.8;max-width:480px;letter-spacing:.04em}
+.print-btn{display:inline-flex;align-items:center;gap:10px;background:var(--brass);color:var(--forest);font-family:'Josefin Sans',sans-serif;font-size:11px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;padding:16px 32px;text-decoration:none;white-space:nowrap;cursor:pointer;border:none;transition:background .2s}
+.print-btn:hover{background:var(--brass-light)}
+
+/* FOOTER */
+footer{background:var(--forest);padding:40px 72px;display:flex;justify-content:space-between;align-items:center}
+.ft-copy{font-size:11px;font-weight:300;color:rgba(245,240,232,.45);letter-spacing:.08em}
+.ft-back{font-size:11px;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);text-decoration:none}
+.ft-back:hover{color:var(--brass-light)}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{padding:16px 24px}
+  .page-hero{padding:48px 24px 40px}
+  .content{padding:48px 24px}
+  .stat-strip{grid-template-columns:1fr 1fr}
+  .print-callout{flex-direction:column;padding:36px 28px;text-align:center}
+  footer{flex-direction:column;gap:16px;padding:32px 24px;text-align:center}
+}
+
+@media print{
+  nav, .print-callout, footer, .nav-back{display:none!important}
+  .page-hero{padding:20px;background:white!important}
+  .hero-title, .hero-sub, .hero-label{color:black!important}
+  .content{padding:20px}
+  body{background:white}
+  .spot-grid, .stat-strip{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><img src="TaraLogo.jpg" alt="The Tara" style="height:38px;width:38px;object-fit:cover;border-radius:2px;margin-right:10px;vertical-align:middle;opacity:.9">The <span>Tara</span></a>
+  <a href="index.html" class="nav-back">← Back to The Tara</a>
+</nav>
+
+<div class="page-hero">
+  <div class="hero-label">The Tara · Bellaire, Michigan</div>
+  <h1 class="hero-title">Downtown, <em>steps away.</em></h1>
+  <p class="hero-sub">You genuinely don't need a car once you're here. Downtown Bellaire — Bridge Street's breweries and tasting rooms, dining, shops, and the county's 1905 courthouse square — is a short walk from The Tara.</p>
+</div>
+
+<div class="content">
+
+  <div class="intro-block">
+    <h2 class="intro-title">A village built <em>around its square.</em></h2>
+    <p class="intro-body">Bellaire is the county seat of Antrim County, and downtown still centers on the Courthouse Square the way it has since 1879. Bridge Street carries the brewery, distillery and cidery; the square carries the history; and it's all within a few blocks of each other — and of The Tara.</p>
+  </div>
+
+  <div class="stat-strip">
+    <div class="stat-cell"><div class="stat-n">7min</div><div class="stat-l">Walk to Short's</div></div>
+    <div class="stat-cell"><div class="stat-n">1905</div><div class="stat-l">Courthouse Built</div></div>
+    <div class="stat-cell"><div class="stat-n">3</div><div class="stat-l">Tasting Rooms on Bridge St</div></div>
+    <div class="stat-cell"><div class="stat-n">Steps</div><div class="stat-l">To Your Dock</div></div>
+  </div>
+
+  <!-- SECTIONS -->
+  <p style="font-size:10px;font-weight:400;letter-spacing:.4em;text-transform:uppercase;color:var(--brass);margin-bottom:32px;display:flex;align-items:center;gap:12px">Downtown Bellaire <span style="display:block;width:34px;height:1px;background:var(--brass)"></span></p>
+
+  <div class="spot-grid">
+    <div class="spot-cat">
+      <div class="spot-cat-title">Breweries, Spirits &amp; Cider</div>
+      <h3>Bridge Street's Tasting Rooms</h3>
+      <ul class="spot-list">
+        <li>Short's Brewing Company — 121 N Bridge St</li>
+        <li>Mammoth Distilling — 109 N Bridge St</li>
+        <li>Bee Well Mead &amp; Cider — 116 N Bridge St</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Dining</div>
+      <h3>Where to Eat</h3>
+      <ul class="spot-list">
+        <li>Chloe's Chop House — Antrim County's fine steakhouse</li>
+        <li>The Corner Bistro</li>
+        <li>Toonies Fish &amp; Steakhouse</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Shops &amp; Sights</div>
+      <h3>Courthouse Square</h3>
+      <ul class="spot-list">
+        <li>Antrim County Courthouse — S. Cayuga St, built 1904–05, National Register of Historic Places</li>
+        <li>Bellaire Area Historical Society &amp; Museum — N. Bridge St</li>
+        <li>Boutiques &amp; antique shops around the square</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Beyond Bridge Street</div>
+      <h3>A Few Minutes Further</h3>
+      <ul class="spot-list">
+        <li>Bellaire Theatre — Art Deco, built 1940</li>
+        <li>Torch Lake Cellars — Antrim County's first winery, Clam Lake Rd</li>
+        <li>Bellaire movie theatre &amp; shops · 2 min drive</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CALLOUT -->
+  <div class="print-callout">
+    <div class="print-text">
+      <h3>Take the list with you.</h3>
+      <p>Print this page to keep in your pocket, or save it to your phone before you head into town. We're happy to point you to what's open when you arrive.</p>
+    </div>
+    <button class="print-btn" onclick="window.print()">🖨 &nbsp;Print This Page</button>
+  </div>
+
+  <!-- CTA -->
+  <div style="text-align:center;padding:20px 0 40px">
+    <p style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:var(--text-dark);margin-bottom:16px">Ready to walk into town?</p>
+    <p style="font-size:14px;font-weight:300;color:var(--text-mid);margin-bottom:28px;letter-spacing:.04em">Downtown Bellaire is a short walk from your front door at The Tara.</p>
+    <a href="index.html#returning" style="display:inline-block;background:var(--brass);color:var(--forest);font-family:'Josefin Sans',sans-serif;font-size:11px;font-weight:400;letter-spacing:.25em;text-transform:uppercase;padding:16px 38px;text-decoration:none">Reserve Your Week</a>
+  </div>
+
+</div>
+
+<footer>
+  <span class="ft-copy">© 2026 The Tara · Bellaire, Michigan · 315 Seneca St · 231.431.0041</span>
+  <a href="index.html" class="ft-back">← Back to The Tara</a>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bellaire Canoeing &amp; Kayaking Guide — The Tara · Bellaire, Michigan</title>
+<meta name="description" content="A guest paddling guide from The Tara's dock in Bellaire, Michigan: the Intermediate River, Lake Bellaire, and the Grass River Natural Area — routes, distances, and what to expect on the water.">
+<meta property="og:title" content="Bellaire Canoeing & Kayaking Guide — The Tara · Bellaire, Michigan">
+<meta property="og:description" content="Paddle routes from The Tara's dock — the Intermediate River, Lake Bellaire, and the Grass River Natural Area.">
+<meta property="og:image" content="https://bellairetara.com/og-image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bellairetara.com/canoeing-kayaking.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a2e1e">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="canonical" href="https://bellairetara.com/canoeing-kayaking.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1a2e1e;--cream:#f5f0e8;--cream-dark:#ede6d6;--brass:#b8976a;--brass-light:#d4b48a;--text-dark:#1a1a14;--text-mid:#4a4a3a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Josefin Sans',sans-serif;background:var(--cream);color:var(--text-dark);-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{background:var(--forest);padding:18px 52px;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:500;color:var(--cream);letter-spacing:.12em;text-decoration:none}
+.nav-logo span{color:var(--brass-light)}
+.nav-back{font-size:11px;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,240,232,.75);text-decoration:none;display:flex;align-items:center;gap:8px;transition:color .2s}
+.nav-back:hover{color:var(--brass-light)}
+
+/* HERO */
+.page-hero{background:var(--forest);padding:72px 72px 60px;position:relative;overflow:hidden}
+.page-hero::before{content:'Paddle the Chain';position:absolute;top:-20px;right:-40px;font-family:'Cormorant Garamond',serif;font-size:140px;font-weight:300;color:rgba(184,151,106,.04);line-height:1;pointer-events:none;white-space:nowrap}
+.hero-label{font-size:10px;font-weight:400;letter-spacing:.4em;text-transform:uppercase;color:var(--brass);margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.hero-label::after{content:'';display:block;width:34px;height:1px;background:var(--brass)}
+.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,6vw,80px);font-weight:300;color:var(--cream);line-height:1;margin-bottom:20px}
+.hero-title em{font-style:italic;color:var(--brass-light)}
+.hero-sub{font-size:14px;font-weight:300;color:rgba(245,240,232,.75);max-width:560px;line-height:1.9;letter-spacing:.04em}
+
+/* MAIN CONTENT */
+.content{max-width:1200px;margin:0 auto;padding:72px 52px}
+
+/* MAP SECTION */
+.map-section{display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:start;margin-bottom:80px}
+.map-container{position:relative}
+.map-container img{width:100%;border:4px solid var(--forest);display:block}
+.map-caption{margin-top:12px;font-size:11px;font-weight:300;color:var(--text-mid);letter-spacing:.08em;line-height:1.6;text-align:center}
+.map-info{display:flex;flex-direction:column;gap:28px}
+.map-info-title{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;line-height:1.2;color:var(--text-dark);margin-bottom:8px}
+.map-info-title em{font-style:italic;color:#3a5c42}
+.map-info-body{font-size:14px;font-weight:300;line-height:1.9;color:var(--text-mid)}
+
+/* SPOT GRID */
+.spot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2px;margin-bottom:72px}
+.spot-cat{background:white;padding:32px 28px;border-top:3px solid var(--brass)}
+.spot-cat-title{font-size:10px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:16px}
+.spot-cat h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:300;color:var(--text-dark);margin-bottom:14px;line-height:1.3}
+.spot-list{list-style:none;font-size:13px;font-weight:300;color:var(--text-mid);line-height:2.2;letter-spacing:.03em}
+.spot-list li::before{content:'→ ';color:var(--brass);font-size:11px}
+
+/* CALLOUT */
+.print-callout{background:var(--forest);padding:52px 60px;display:flex;justify-content:space-between;align-items:center;gap:40px;margin-bottom:72px}
+.print-text h3{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:var(--cream);margin-bottom:10px}
+.print-text p{font-size:13px;font-weight:300;color:rgba(245,240,232,.72);line-height:1.8;max-width:480px;letter-spacing:.04em}
+.print-btn{display:inline-flex;align-items:center;gap:10px;background:var(--brass);color:var(--forest);font-family:'Josefin Sans',sans-serif;font-size:11px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;padding:16px 32px;text-decoration:none;white-space:nowrap;cursor:pointer;border:none;transition:background .2s}
+.print-btn:hover{background:var(--brass-light)}
+
+/* FOOTER */
+footer{background:var(--forest);padding:40px 72px;display:flex;justify-content:space-between;align-items:center}
+.ft-copy{font-size:11px;font-weight:300;color:rgba(245,240,232,.45);letter-spacing:.08em}
+.ft-back{font-size:11px;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);text-decoration:none}
+.ft-back:hover{color:var(--brass-light)}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{padding:16px 24px}
+  .page-hero{padding:48px 24px 40px}
+  .content{padding:48px 24px}
+  .map-section{grid-template-columns:1fr;gap:36px}
+  .print-callout{flex-direction:column;padding:36px 28px;text-align:center}
+  footer{flex-direction:column;gap:16px;padding:32px 24px;text-align:center}
+}
+
+@media print{
+  nav, .print-callout, footer, .nav-back{display:none!important}
+  .page-hero{padding:20px;background:white!important}
+  .hero-title, .hero-sub, .hero-label{color:black!important}
+  .content{padding:20px}
+  body{background:white}
+  .map-container img{border:1px solid #ccc}
+  .spot-grid{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><img src="TaraLogo.jpg" alt="The Tara" style="height:38px;width:38px;object-fit:cover;border-radius:2px;margin-right:10px;vertical-align:middle;opacity:.9">The <span>Tara</span></a>
+  <a href="index.html" class="nav-back">← Back to The Tara</a>
+</nav>
+
+<div class="page-hero">
+  <div class="hero-label">The Tara · Bellaire, Michigan</div>
+  <h1 class="hero-title">Paddle from <em>the dock.</em></h1>
+  <p class="hero-sub">Kayaks and paddleboards are included at The Tara. Put in at your dock on the Intermediate River and you're on the water in the Grass River Natural Area, Lake Bellaire, or both within the hour.</p>
+</div>
+
+<div class="content">
+
+  <!-- MAP + INTRO -->
+  <div class="map-section">
+    <div class="map-container">
+      <img src="Riverfront1.jpg" alt="The Intermediate River put-in at The Tara's dock, Bellaire, Michigan">
+      <p class="map-caption">Your put-in — the Intermediate River at The Tara's dock</p>
+    </div>
+    <div class="map-info">
+      <div>
+        <h2 class="map-info-title">Calm water, <em>protected shoreline.</em></h2>
+        <p class="map-info-body">From the village of Bellaire, paddlers travel the Intermediate River into Lake Bellaire, then into the Grass River and Clam Lake — much of it through the protected shoreline of the Grass River Natural Area, a 1,492-acre preserve with boardwalks and calm, low-impact water.</p>
+      </div>
+      <div style="background:var(--cream-dark);padding:24px 28px;border-left:3px solid var(--brass)">
+        <p style="font-size:10px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:10px">By the numbers</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--text-dark)">2.5mi</div><div style="font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--text-mid)">Grass River, Paddled</div></div>
+          <div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--text-dark)">10.2mi</div><div style="font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--text-mid)">Lake Bellaire Loop</div></div>
+          <div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--text-dark)">1,492ac</div><div style="font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--text-mid)">Grass River Natural Area</div></div>
+          <div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--text-dark)">Steps</div><div style="font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--text-mid)">To Your Dock</div></div>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:10px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:12px">Good to know</p>
+        <p class="map-info-body">Life jackets are required for every paddler — Michigan law for children under 6, strongly recommended for everyone. The Grass River Natural Area's boardwalk trail is a good land-side companion if you want to see the water from above first.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTIONS -->
+  <p style="font-size:10px;font-weight:400;letter-spacing:.4em;text-transform:uppercase;color:var(--brass);margin-bottom:32px;display:flex;align-items:center;gap:12px">Paddle Routes <span style="display:block;width:34px;height:1px;background:var(--brass)"></span></p>
+
+  <div class="spot-grid">
+    <div class="spot-cat">
+      <div class="spot-cat-title">The Classic Route</div>
+      <h3>Dock to the Grass River</h3>
+      <ul class="spot-list">
+        <li>Intermediate River → Lake Bellaire</li>
+        <li>Grass River → Clam Lake</li>
+        <li>Protected shoreline the whole way</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Difficulty &amp; Distance</div>
+      <h3>Flat Water, Family Friendly</h3>
+      <ul class="spot-list">
+        <li>Grass River — 2.5mi, calm &amp; easy</li>
+        <li>Lake Bellaire — 10.2mi loop, intermediate</li>
+        <li>No rapids; wind is the main variable</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Wildlife to Watch For</div>
+      <h3>The Natural Area's Residents</h3>
+      <ul class="spot-list">
+        <li>Waterfowl &amp; songbirds along the boardwalks</li>
+        <li>Turtles &amp; herons in the marsh edges</li>
+        <li>Bring binoculars — it's a birding destination</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Gear &amp; Rentals</div>
+      <h3>What You'll Need</h3>
+      <ul class="spot-list">
+        <li>Kayaks &amp; paddleboards included at The Tara</li>
+        <li>Grass River Natural Area also rents kayaks</li>
+        <li>Paddles &amp; Pedals — local rental outfitter</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CALLOUT -->
+  <div class="print-callout">
+    <div class="print-text">
+      <h3>Take the route with you.</h3>
+      <p>Print this page or save it to your phone before you launch. Ask us about current water levels and which route fits your afternoon.</p>
+    </div>
+    <button class="print-btn" onclick="window.print()">🖨 &nbsp;Print This Page</button>
+  </div>
+
+  <!-- CTA -->
+  <div style="text-align:center;padding:20px 0 40px">
+    <p style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:var(--text-dark);margin-bottom:16px">Ready to put in?</p>
+    <p style="font-size:14px;font-weight:300;color:var(--text-mid);margin-bottom:28px;letter-spacing:.04em">Your kayaks are waiting at the dock on the Intermediate River.</p>
+    <a href="index.html#returning" style="display:inline-block;background:var(--brass);color:var(--forest);font-family:'Josefin Sans',sans-serif;font-size:11px;font-weight:400;letter-spacing:.25em;text-transform:uppercase;padding:16px 38px;text-decoration:none">Reserve Your Week</a>
+  </div>
+
+</div>
+
+<footer>
+  <span class="ft-copy">© 2026 The Tara · Bellaire, Michigan · 315 Seneca St · 231.431.0041</span>
+  <a href="index.html" class="ft-back">← Back to The Tara</a>
+</footer>
+
+</body>
+</html>

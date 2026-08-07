@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bellaire Boating Guide — The Tara · Bellaire, Michigan</title>
+<meta name="description" content="A guest boating guide to the Elk River Chain of Lakes from The Tara's private dock in Bellaire, Michigan: launch sites, routes to Torch Lake, rentals, and the rules of the water.">
+<meta property="og:title" content="Bellaire Boating Guide — The Tara · Bellaire, Michigan">
+<meta property="og:description" content="Launch sites, the route to Torch Lake, rentals, and boating etiquette on the Elk River Chain of Lakes — from The Tara's private dock.">
+<meta property="og:image" content="https://bellairetara.com/og-image.jpg">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bellairetara.com/boating.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1a2e1e">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="canonical" href="https://bellairetara.com/boating.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1a2e1e;--cream:#f5f0e8;--cream-dark:#ede6d6;--brass:#b8976a;--brass-light:#d4b48a;--text-dark:#1a1a14;--text-mid:#4a4a3a}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Josefin Sans',sans-serif;background:var(--cream);color:var(--text-dark);-webkit-font-smoothing:antialiased}
+
+/* NAV */
+nav{background:var(--forest);padding:18px 52px;display:flex;justify-content:space-between;align-items:center}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:500;color:var(--cream);letter-spacing:.12em;text-decoration:none}
+.nav-logo span{color:var(--brass-light)}
+.nav-back{font-size:11px;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:rgba(245,240,232,.75);text-decoration:none;display:flex;align-items:center;gap:8px;transition:color .2s}
+.nav-back:hover{color:var(--brass-light)}
+
+/* HERO */
+.page-hero{background:var(--forest);padding:72px 72px 60px;position:relative;overflow:hidden}
+.page-hero::before{content:'On the Water';position:absolute;top:-20px;right:-40px;font-family:'Cormorant Garamond',serif;font-size:160px;font-weight:300;color:rgba(184,151,106,.04);line-height:1;pointer-events:none;white-space:nowrap}
+.hero-label{font-size:10px;font-weight:400;letter-spacing:.4em;text-transform:uppercase;color:var(--brass);margin-bottom:16px;display:flex;align-items:center;gap:12px}
+.hero-label::after{content:'';display:block;width:34px;height:1px;background:var(--brass)}
+.hero-title{font-family:'Cormorant Garamond',serif;font-size:clamp(42px,6vw,80px);font-weight:300;color:var(--cream);line-height:1;margin-bottom:20px}
+.hero-title em{font-style:italic;color:var(--brass-light)}
+.hero-sub{font-size:14px;font-weight:300;color:rgba(245,240,232,.75);max-width:560px;line-height:1.9;letter-spacing:.04em}
+
+/* MAIN CONTENT */
+.content{max-width:1200px;margin:0 auto;padding:72px 52px}
+
+/* MAP SECTION */
+.map-section{display:grid;grid-template-columns:1fr 420px;gap:60px;align-items:start;margin-bottom:80px}
+.map-container{position:relative}
+.map-container img{width:100%;border:4px solid var(--forest);display:block}
+.map-caption{margin-top:12px;font-size:11px;font-weight:300;color:var(--text-mid);letter-spacing:.08em;line-height:1.6;text-align:center}
+.map-info{display:flex;flex-direction:column;gap:28px}
+.map-info-title{font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;line-height:1.2;color:var(--text-dark);margin-bottom:8px}
+.map-info-title em{font-style:italic;color:#3a5c42}
+.map-info-body{font-size:14px;font-weight:300;line-height:1.9;color:var(--text-mid)}
+
+/* SPOT GRID */
+.spot-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:2px;margin-bottom:72px}
+.spot-cat{background:white;padding:32px 28px;border-top:3px solid var(--brass)}
+.spot-cat-title{font-size:10px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:16px}
+.spot-cat h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:300;color:var(--text-dark);margin-bottom:14px;line-height:1.3}
+.spot-list{list-style:none;font-size:13px;font-weight:300;color:var(--text-mid);line-height:2.2;letter-spacing:.03em}
+.spot-list li::before{content:'→ ';color:var(--brass);font-size:11px}
+
+/* CALLOUT */
+.print-callout{background:var(--forest);padding:52px 60px;display:flex;justify-content:space-between;align-items:center;gap:40px;margin-bottom:72px}
+.print-text h3{font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:var(--cream);margin-bottom:10px}
+.print-text p{font-size:13px;font-weight:300;color:rgba(245,240,232,.72);line-height:1.8;max-width:480px;letter-spacing:.04em}
+.print-btn{display:inline-flex;align-items:center;gap:10px;background:var(--brass);color:var(--forest);font-family:'Josefin Sans',sans-serif;font-size:11px;font-weight:400;letter-spacing:.22em;text-transform:uppercase;padding:16px 32px;text-decoration:none;white-space:nowrap;cursor:pointer;border:none;transition:background .2s}
+.print-btn:hover{background:var(--brass-light)}
+
+/* FOOTER */
+footer{background:var(--forest);padding:40px 72px;display:flex;justify-content:space-between;align-items:center}
+.ft-copy{font-size:11px;font-weight:300;color:rgba(245,240,232,.45);letter-spacing:.08em}
+.ft-back{font-size:11px;font-weight:300;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);text-decoration:none}
+.ft-back:hover{color:var(--brass-light)}
+
+/* MOBILE */
+@media(max-width:768px){
+  nav{padding:16px 24px}
+  .page-hero{padding:48px 24px 40px}
+  .content{padding:48px 24px}
+  .map-section{grid-template-columns:1fr;gap:36px}
+  .print-callout{flex-direction:column;padding:36px 28px;text-align:center}
+  footer{flex-direction:column;gap:16px;padding:32px 24px;text-align:center}
+}
+
+@media print{
+  nav, .print-callout, footer, .nav-back{display:none!important}
+  .page-hero{padding:20px;background:white!important}
+  .hero-title, .hero-sub, .hero-label{color:black!important}
+  .content{padding:20px}
+  body{background:white}
+  .map-container img{border:1px solid #ccc}
+  .spot-grid{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo"><img src="TaraLogo.jpg" alt="The Tara" style="height:38px;width:38px;object-fit:cover;border-radius:2px;margin-right:10px;vertical-align:middle;opacity:.9">The <span>Tara</span></a>
+  <a href="index.html" class="nav-back">← Back to The Tara</a>
+</nav>
+
+<div class="page-hero">
+  <div class="hero-label">The Tara · Bellaire, Michigan</div>
+  <h1 class="hero-title">On the <em>water.</em></h1>
+  <p class="hero-sub">Your dock sits on the Intermediate River, the connector into the 14-lake Elk River Chain of Lakes. Here's how to launch, where the chain goes, and the rules that keep it pleasant for everyone on it.</p>
+</div>
+
+<div class="content">
+
+  <!-- MAP + INTRO -->
+  <div class="map-section">
+    <div class="map-container">
+      <img src="Boat_Lake_Scenic.jpg" alt="Boating on Lake Bellaire, part of the Elk River Chain of Lakes near The Tara">
+      <p class="map-caption">Lake Bellaire, minutes from The Tara's dock</p>
+    </div>
+    <div class="map-info">
+      <div>
+        <h2 class="map-info-title">Fourteen lakes, <em>one river out your door.</em></h2>
+        <p class="map-info-body">The Intermediate River runs from The Tara's dock into Lake Bellaire, then connects — via the Grass River and Clam Lake — to Torch Lake, part of the roughly 75-mile Elk River Chain of Lakes that eventually drains to Grand Traverse Bay. Kayaks and paddleboards are included at The Tara; ask us about the pontoon.</p>
+      </div>
+      <div style="background:var(--cream-dark);padding:24px 28px;border-left:3px solid var(--brass)">
+        <p style="font-size:10px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:10px">By the numbers</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+          <div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--text-dark)">14</div><div style="font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--text-mid)">Lakes in the Chain</div></div>
+          <div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--text-dark)">~75mi</div><div style="font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--text-mid)">Elk River Chain of Lakes</div></div>
+          <div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--text-dark)">10min</div><div style="font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--text-mid)">Torch Lake Sandbar, by Boat</div></div>
+          <div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:300;color:var(--text-dark)">Steps</div><div style="font-size:11px;font-weight:300;letter-spacing:.1em;color:var(--text-mid)">To Your Dock</div></div>
+        </div>
+      </div>
+      <div>
+        <p style="font-size:10px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--brass);margin-bottom:12px">Good to know</p>
+        <p class="map-info-body">Michigan doesn't require boater registration for kayaks/canoes under paddle power, but powerboats do need current registration. Pair this guide with our <a href="fishing.html" style="color:#3a5c42">fishing map</a> for depths and spots on Lake Bellaire.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTIONS -->
+  <p style="font-size:10px;font-weight:400;letter-spacing:.4em;text-transform:uppercase;color:var(--brass);margin-bottom:32px;display:flex;align-items:center;gap:12px">On the Water <span style="display:block;width:34px;height:1px;background:var(--brass)"></span></p>
+
+  <div class="spot-grid">
+    <div class="spot-cat">
+      <div class="spot-cat-title">From Your Dock</div>
+      <h3>The Route to Torch Lake</h3>
+      <ul class="spot-list">
+        <li>Intermediate River → Lake Bellaire</li>
+        <li>Grass River &amp; Clam Lake → Torch Lake</li>
+        <li>Torch Lake sandbar · ~10 min by boat</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Launch Sites</div>
+      <h3>Public Access Nearby</h3>
+      <ul class="spot-list">
+        <li>Fisherman's Paradise DNR Access Site — Lake Bellaire</li>
+        <li>Intermediate River public launch</li>
+        <li>Ohio Street launch, Village of Bellaire</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Rentals &amp; Gear</div>
+      <h3>What's Included, What's Nearby</h3>
+      <ul class="spot-list">
+        <li>Kayaks &amp; paddleboards included at The Tara</li>
+        <li>Pontoon — ask us about availability</li>
+        <li>Paddles &amp; Pedals — local rental outfitter</li>
+      </ul>
+    </div>
+    <div class="spot-cat">
+      <div class="spot-cat-title">Rules &amp; Etiquette</div>
+      <h3>Sharing the Chain</h3>
+      <ul class="spot-list">
+        <li>Michigan Recreation Passport required at DNR access sites</li>
+        <li>No-wake near docks, channels &amp; the river</li>
+        <li>Life jackets for every paddler — Michigan law for children under 6</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- CALLOUT -->
+  <div class="print-callout">
+    <div class="print-text">
+      <h3>Take the route with you.</h3>
+      <p>Print this page or save it to your phone before you launch. Ask us at check-in for the current water conditions and where the pontoon is tied up.</p>
+    </div>
+    <button class="print-btn" onclick="window.print()">🖨 &nbsp;Print This Page</button>
+  </div>
+
+  <!-- CTA -->
+  <div style="text-align:center;padding:20px 0 40px">
+    <p style="font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:300;color:var(--text-dark);margin-bottom:16px">Ready to cast off?</p>
+    <p style="font-size:14px;font-weight:300;color:var(--text-mid);margin-bottom:28px;letter-spacing:.04em">It all starts from your private dock on the Intermediate River.</p>
+    <a href="index.html#returning" style="display:inline-block;background:var(--brass);color:var(--forest);font-family:'Josefin Sans',sans-serif;font-size:11px;font-weight:400;letter-spacing:.25em;text-transform:uppercase;padding:16px 38px;text-decoration:none">Reserve Your Week</a>
+  </div>
+
+</div>
+
+<footer>
+  <span class="ft-copy">© 2026 The Tara · Bellaire, Michigan · 315 Seneca St · 231.431.0041</span>
+  <a href="index.html" class="ft-back">← Back to The Tara</a>
+</footer>
+
+</body>
+</html>
