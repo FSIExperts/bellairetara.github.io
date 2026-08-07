@@ -230,21 +230,6 @@ section{position:relative}
 .f-btn:hover{background:var(--brass-light)}
 .f-note{font-size:10px;font-weight:300;color:rgba(245,240,232,.3);text-align:center;margin-top:13px;line-height:1.65}
 
-/* BOOK SECTION */
-.book-sec{background:var(--forest);padding:92px 68px;text-align:center}
-.book-sec .s-label{justify-content:center}
-.book-sec .s-label::before,.book-sec .s-label::after{content:'';display:block;width:34px;height:1px;background:var(--brass)}
-.book-sec .s-head{color:var(--cream);margin:0 auto 18px;max-width:520px}
-.book-sec .s-head em{color:var(--brass-light)}
-.book-sub{font-size:13px;font-weight:300;line-height:1.85;color:rgba(245,240,232,.48);max-width:460px;margin:0 auto 48px}
-.book-opts{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;max-width:820px;margin:0 auto;background:rgba(184,151,106,.1)}
-.book-opt{background:var(--forest-mid);padding:46px 34px;display:flex;flex-direction:column;align-items:center;gap:16px;text-decoration:none;transition:background .25s}
-.book-opt:hover{background:var(--forest-light)}
-.book-ico{width:50px;height:50px;border:1px solid rgba(184,151,106,.22);display:flex;align-items:center;justify-content:center;font-size:20px}
-.book-nm{font-size:11px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--cream)}
-.book-ds{font-size:12px;font-weight:300;line-height:1.7;color:rgba(245,240,232,.70);text-align:center}
-.book-lk{font-size:10px;font-weight:400;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);border-bottom:1px solid var(--brass);padding-bottom:2px}
-
 /* FAQ */
 .faq-sec{background:var(--cream-dark);padding:92px 68px;display:grid;grid-template-columns:1fr 2fr;gap:84px;align-items:start}
 .faq-sec .s-head em{color:var(--forest-light)}
@@ -315,7 +300,6 @@ footer{background:#111209;padding:64px 68px 40px}
   .cal-sec{padding:68px 32px}.cal-inner{grid-template-columns:1fr;gap:40px}
   .rev-sec{padding:68px 32px}.rev-top{grid-template-columns:1fr;gap:28px}
   .ret{grid-template-columns:1fr;padding:68px 32px;gap:40px}
-  .book-sec{padding:68px 32px}
   .faq-sec{grid-template-columns:1fr;padding:68px 32px;gap:36px}
   .soc-strip{padding:40px 32px}
   footer{padding:52px 32px 34px}.ft-grid{grid-template-columns:1fr 1fr;gap:32px}
@@ -337,7 +321,6 @@ footer{background:#111209;padding:64px 68px 40px}
   .rev-sec{padding:56px 20px}.rev-cards{grid-template-columns:1fr}
   .rev-cards .r-card:last-child{display:block}
   .ret{padding:56px 20px}.ret-form{padding:34px 20px}.f-row{grid-template-columns:1fr}
-  .book-sec{padding:56px 20px}.book-opts{grid-template-columns:1fr}
   .faq-sec{padding:56px 20px}
   .soc-strip{flex-direction:column;align-items:flex-start;padding:40px 20px}
   footer{padding:44px 20px 30px}.ft-grid{grid-template-columns:1fr}.ft-bottom{flex-direction:column;align-items:flex-start}
@@ -351,10 +334,12 @@ footer{background:#111209;padding:64px 68px 40px}
   <button class="mob-close" id="mobClose">✕</button>
   <a href="#about" onclick="closeMob()">The House</a>
   <a href="#gallery" onclick="closeMob()">Gallery</a>
+  <a href="#explore" onclick="closeMob()">Explore</a>
+  <a href="visitors.html">Guides</a>
   <a href="#availability" onclick="closeMob()">Availability</a>
   <a href="#reviews" onclick="closeMob()">Reviews</a>
-  <a href="#returning" onclick="closeMob()">Book Direct</a>
   <a href="#faq" onclick="closeMob()">FAQ</a>
+  <a href="#returning" onclick="closeMob()">Book Direct</a>
   <div class="mob-contact">
     <div>📞 231.431.0041</div>
     <div>✉ <span id="em1"></span></div>
@@ -885,33 +870,6 @@ footer{background:#111209;padding:64px 68px 40px}
       <button type="submit" class="f-btn">Send Inquiry</button>
     </form>
     <p class="f-note">We respond within a few hours. Peak weeks (June 15 – Sept 1) are Saturday to Saturday.</p>
-  </div>
-</section>
-
-<!-- BOOK OPTIONS -->
-<section class="book-sec" id="book">
-  <p class="s-label reveal">Book Your Stay</p>
-  <h2 class="s-head reveal">Choose how you<br><em>prefer to book.</em></h2>
-  <p class="book-sub reveal">We're on the major platforms for your convenience. Or reach out directly — especially if you're a returning guest or want a specific week held.</p>
-  <div class="book-opts reveal">
-    <a href="#returning" class="book-opt">
-      <div class="book-ico">✉</div>
-      <div class="book-nm">Direct · Best Value</div>
-      <div class="book-ds">Best for returning guests & specific week holds. No service fees for either of us.</div>
-      <span class="book-lk">Inquire Now</span>
-    </a>
-    <a href="https://www.airbnb.com/rooms/942041469547050838" target="_blank" class="book-opt">
-      <div class="book-ico">⬡</div>
-      <div class="book-nm">Airbnb</div>
-      <div class="book-ds">Real-time availability, instant booking, and AirCover protection.</div>
-      <span class="book-lk">View on Airbnb</span>
-    </a>
-    <a href="https://www.vrbo.com/3201975" target="_blank" class="book-opt">
-      <div class="book-ico">⬡</div>
-      <div class="book-nm">VRBO</div>
-      <div class="book-ds">Preferred by many families for week-long summer vacation bookings.</div>
-      <span class="book-lk">View on VRBO</span>
-    </a>
   </div>
 </section>
 
