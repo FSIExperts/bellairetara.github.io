@@ -1,0 +1,20 @@
+# --- PRIVATE: guest PII — NEVER deploy to the public site ---
+Tara-Guest-Hitlist.*
+crm*.csv
+*Guest*CRM*
+
+# --- internal deliverables (not for the public site) ---
+stationery/
+guides-pdf/
+The-Tara-River-Sign-*
+tara-map-preview.html
+tara-map.png
+tara-map.svg
+tara-map-onsite.png
+
+# --- scratch / backups / full-res originals ---
+*.bak
+_*.png
+house-hires.jpg
+house-front.jpg
+riverfront-hires.jpg
