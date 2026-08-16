@@ -63,10 +63,10 @@ document.documentElement.setAttribute('data-season',(q||byMonth[m]));})();
 <style>
 :root{--forest:#1a2e1e;--forest-mid:#253828;--forest-light:#3a5c42;--cream:#f5f0e8;--cream-dark:#ede6d6;--brass:#b8976a;--brass-light:#d4b48a;--river-light:#7ab0c2;--text-dark:#1a1a14;--text-mid:#4a4a3a;--text-light:#6a6a5a}
 /* ── SEASONAL PALETTES (OSMM 2026-08-07, DD request). Same var names, swapped by data-season. Tune the hexes to taste. ── */
-:root[data-season="summer"]{--forest:#1e4a37;--forest-mid:#2a6349;--forest-light:#409070;--cream:#f6f5ef;--cream-dark:#e5ede9;--brass:#3d8ea3;--brass-light:#7ab0c2;--river-light:#3d8ea3}
-:root[data-season="autumn"]{--forest:#2c3618;--forest-mid:#3c4826;--forest-light:#5c6a38;--cream:#f4ecda;--cream-dark:#e8dcc2;--brass:#c07a26;--brass-light:#d8a044}
-:root[data-season="winter"]{--forest:#16241b;--forest-mid:#20342a;--forest-light:#3a5548;--cream:#f8f8f6;--cream-dark:#ececea;--brass:#8792a0;--brass-light:#aab6c2;--river-light:#8792a0}
-:root[data-season="spring"]{--forest:#2f6b3f;--forest-mid:#3c7d4d;--forest-light:#5aa06a;--cream:#f6f5ee;--cream-dark:#e9e6dc;--brass:#c9a24a;--brass-light:#dcc074}
+:root[data-season="summer"]{--forest:#1e4a37;--forest-mid:#2a6349;--forest-light:#409070;--cream:#f6f5ef;--cream-dark:#e5ede9;--brass:#3d8ea3;--brass-light:#7ab0c2;--river-light:#3d8ea3;--hero-img:url('house-hires-web.jpg')}
+:root[data-season="autumn"]{--forest:#2c3618;--forest-mid:#3c4826;--forest-light:#5c6a38;--cream:#f4ecda;--cream-dark:#e8dcc2;--brass:#c07a26;--brass-light:#d8a044;--hero-img:url('house-hires-web.jpg')}
+:root[data-season="winter"]{--forest:#16241b;--forest-mid:#20342a;--forest-light:#3a5548;--cream:#f8f8f6;--cream-dark:#ececea;--brass:#8792a0;--brass-light:#aab6c2;--river-light:#8792a0;--hero-img:url('winter_exterior.jpg')}
+:root[data-season="spring"]{--forest:#2f6b3f;--forest-mid:#3c7d4d;--forest-light:#5aa06a;--cream:#f6f5ee;--cream-dark:#e9e6dc;--brass:#c9a24a;--brass-light:#dcc074;--hero-img:url('house-front-web.jpg')}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'Josefin Sans',sans-serif;font-size:15px;background:var(--cream);color:var(--text-dark);overflow-x:hidden;-webkit-font-smoothing:antialiased}
@@ -366,7 +366,7 @@ footer{background:#111209;padding:64px 68px 40px}
 
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-bg" style="background:linear-gradient(to bottom, rgba(0,0,0,.45) 0%, rgba(0,0,0,.1) 20%, rgba(26,46,30,.0) 40%, rgba(26,46,30,.55) 65%, rgba(26,46,30,.93) 100%),url('winter_exterior.jpg') center/cover no-repeat;animation:heroZ 18s ease-out forwards"></div>
+  <div class="hero-bg" style="background:linear-gradient(to bottom, rgba(0,0,0,.45) 0%, rgba(0,0,0,.1) 20%, rgba(26,46,30,.0) 40%, rgba(26,46,30,.55) 65%, rgba(26,46,30,.93) 100%),var(--hero-img) center/cover no-repeat;animation:heroZ 18s ease-out forwards"></div>
   <div class="hero-content">
     <p class="hero-eyebrow">Bellaire, Michigan &nbsp;·&nbsp; Est. 1887</p>
     <h1 class="hero-title">Downtown.<br><em>On the River.</em><br>Yours.</h1>
@@ -471,93 +471,72 @@ footer{background:#111209;padding:64px 68px 40px}
     <div class="map-wrap reveal">
       <div style="background:#1a2e1e;border:2px solid rgba(184,151,106,.3)">
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" style="width:100%;height:auto;display:block">
-
-          <!-- BG -->
           <rect width="400" height="300" fill="#1c3020"/>
-
-          <!-- WOODED TRIANGLE — Seneca St west side -->
-          <polygon points="0,0 180,0 140,230 0,230" fill="#1a2c1e"/>
-          <circle cx="30" cy="40" r="22" fill="#1e3322"/><circle cx="75" cy="30" r="18" fill="#1f3424"/>
-          <circle cx="120" cy="50" r="20" fill="#1e3322"/><circle cx="55" cy="90" r="16" fill="#1f3424"/>
-          <circle cx="100" cy="100" r="18" fill="#1e3322"/><circle cx="30" cy="130" r="14" fill="#1f3424"/>
-          <circle cx="80" cy="150" r="17" fill="#1e3322"/><circle cx="130" cy="130" r="13" fill="#1f3424"/>
-          <circle cx="50" cy="185" r="15" fill="#1e3322"/><circle cx="105" cy="175" r="12" fill="#1f3424"/>
-
-          <!-- RIVER — runs across bottom, behind The Tara -->
-          <path d="M0,245 Q80,238 160,242 Q220,246 280,240 Q340,234 400,238" fill="none" stroke="#3d7a8a" stroke-width="22" stroke-linecap="round"/>
-          <path d="M0,245 Q80,238 160,242 Q220,246 280,240 Q340,234 400,238" fill="none" stroke="#5a9aaa" stroke-width="8" stroke-linecap="round" opacity="0.5"/>
-          <text x="300" y="237" fill="#7ab0c2" font-size="8" font-family="Arial" font-style="italic" opacity="0.9">Intermediate River</text>
-
-          <!-- INTERMEDIATE LAKE — top right -->
-          <ellipse cx="370" cy="55" rx="32" ry="42" fill="#3d7a8a" opacity="0.5"/>
-          <text x="370" y="48" text-anchor="middle" fill="#7ab0c2" font-size="7" font-family="Arial" font-style="italic">Intermediate</text>
-          <text x="370" y="58" text-anchor="middle" fill="#7ab0c2" font-size="7" font-family="Arial" font-style="italic">Lake</text>
-
-          <!-- ROADS — all inline strokes -->
-          <!-- M-88 / S Bridge St vertical -->
-          <line x1="280" y1="0" x2="280" y2="300" stroke="rgba(245,240,232,.22)" stroke-width="3"/>
-          <!-- Broad St horizontal — main downtown -->
-          <line x1="0" y1="175" x2="400" y2="175" stroke="rgba(245,240,232,.2)" stroke-width="3"/>
-          <!-- Cayuga St horizontal -->
-          <line x1="0" y1="215" x2="400" y2="215" stroke="rgba(245,240,232,.12)" stroke-width="2"/>
-          <!-- Ohio St horizontal -->
-          <line x1="150" y1="135" x2="400" y2="135" stroke="rgba(245,240,232,.1)" stroke-width="1.5"/>
-          <!-- Durham horizontal top -->
-          <line x1="0" y1="75" x2="220" y2="75" stroke="rgba(245,240,232,.1)" stroke-width="1.5"/>
-          <!-- Seneca St — diagonal, key street -->
-          <path d="M90,0 Q130,80 155,160 Q163,195 165,245" fill="none" stroke="rgba(245,240,232,.22)" stroke-width="2.5"/>
-          <!-- Elm St right -->
-          <line x1="340" y1="80" x2="340" y2="300" stroke="rgba(245,240,232,.1)" stroke-width="1.5"/>
-
-          <!-- BRIDGES over river -->
-          <rect x="157" y="236" width="16" height="12" fill="rgba(245,240,232,.5)" rx="1"/>
-          <rect x="274" y="232" width="16" height="12" fill="rgba(245,240,232,.5)" rx="1"/>
-          <text x="165" y="258" text-anchor="middle" fill="rgba(245,240,232,.4)" font-size="6.5" font-family="Arial">bridge</text>
-          <text x="282" y="254" text-anchor="middle" fill="rgba(245,240,232,.4)" font-size="6.5" font-family="Arial">bridge</text>
-
-          <!-- STREET LABELS -->
-          <text x="90" y="108" fill="rgba(245,240,232,.3)" font-size="6.5" font-family="Arial" transform="rotate(60,90,108)">SENECA ST</text>
-          <text x="10" y="170" fill="rgba(245,240,232,.3)" font-size="6.5" font-family="Arial">W BROAD ST</text>
-          <text x="295" y="170" fill="rgba(245,240,232,.3)" font-size="6.5" font-family="Arial">E BROAD ST</text>
-          <text x="10" y="210" fill="rgba(245,240,232,.22)" font-size="6" font-family="Arial">W CAYUGA ST</text>
-          <text x="284" y="16" fill="rgba(245,240,232,.3)" font-size="6.5" font-family="Arial">M-88</text>
-
-          <!-- POI DOTS + LABELS -->
-          <!-- Short's Brewing — walk from Tara -->
-          <circle cx="258" cy="190" r="5" fill="#b8976a" opacity="0.9"/>
-          <circle cx="258" cy="190" r="2.5" fill="#f5f0e8"/>
-          <text x="258" y="182" text-anchor="middle" fill="#c8a77a" font-size="7.5" font-family="Arial" font-weight="bold">Short's Brewing</text>
-          <text x="258" y="173" text-anchor="middle" fill="rgba(184,151,106,.65)" font-size="6" font-family="Arial">· walk ·</text>
-
-          <!-- Chloe's -->
-          <circle cx="245" cy="152" r="3" fill="rgba(184,151,106,.65)"/>
-          <text x="245" y="145" text-anchor="middle" fill="rgba(245,240,232,.4)" font-size="6" font-family="Arial">Chloe's</text>
-
-          <!-- Corner Bistro -->
-          <circle cx="292" cy="210" r="3" fill="rgba(184,151,106,.65)"/>
-          <text x="292" y="222" text-anchor="middle" fill="rgba(245,240,232,.4)" font-size="6" font-family="Arial">Corner Bistro</text>
-
-          <!-- Courthouse -->
-          <circle cx="315" cy="188" r="3" fill="rgba(184,151,106,.55)"/>
-          <text x="315" y="180" text-anchor="middle" fill="rgba(245,240,232,.35)" font-size="6" font-family="Arial">Courthouse</text>
-
-          <!-- THE TARA — gold concentric pin -->
-          <circle cx="155" cy="195" r="20" fill="#b8976a" opacity="0.12"/>
-          <circle cx="155" cy="195" r="13" fill="#b8976a" opacity="0.25"/>
-          <circle cx="155" cy="195" r="8" fill="#c8a77a" opacity="0.85"/>
-          <circle cx="155" cy="195" r="4" fill="#f0e4d0"/>
-          <!-- Label pill -->
-          <rect x="100" y="213" width="110" height="19" fill="#b8976a" rx="3"/>
-          <text x="155" y="226" text-anchor="middle" fill="#1a2e1e" font-size="8.5" font-family="Arial" font-weight="bold">THE TARA · 315 SENECA</text>
-
-          <!-- Compass -->
-          <text x="22" y="22" text-anchor="middle" fill="rgba(184,151,106,.8)" font-size="11" font-family="Arial" font-weight="bold">N</text>
-          <line x1="22" y1="25" x2="22" y2="38" stroke="rgba(184,151,106,.55)" stroke-width="1.5"/>
-          <polygon points="22,24 19,31 25,31" fill="rgba(184,151,106,.55)"/>
-
-          <!-- Border -->
+          <g fill="#1e3322"><circle cx="28" cy="120" r="18"/><circle cx="60" cy="170" r="16"/><circle cx="30" cy="220" r="15"/><circle cx="82" cy="250" r="14"/></g>
+          <g fill="#1f3424"><circle cx="45" cy="150" r="11"/><circle cx="28" cy="270" r="12"/><circle cx="105" cy="235" r="11"/></g>
+          <!-- E-W streets -->
+          <line x1="0" y1="28" x2="400" y2="28" stroke="rgba(245,240,232,.1)" stroke-width="1.5"/>
+          <line x1="35" y1="80" x2="180" y2="80" stroke="rgba(245,240,232,.16)" stroke-width="2"/>
+          <line x1="186" y1="196" x2="400" y2="196" stroke="rgba(245,240,232,.2)" stroke-width="2.5"/>
+          <line x1="0" y1="245" x2="400" y2="245" stroke="rgba(245,240,232,.22)" stroke-width="3"/>
+          <!-- W Broad turns down to the OLD BRIDGE (doesn't cross the river) -->
+          <path d="M35,196 L126,196 Q146,196 152,212" fill="none" stroke="rgba(245,240,232,.2)" stroke-width="2.5"/>
+          <!-- N Bridge St (main, crosses river) -->
+          <path d="M172,0 Q168,60 166,132 Q165,205 167,300" fill="none" stroke="rgba(245,240,232,.3)" stroke-width="3.5"/>
+          <!-- N Genesee St (Seneca merges into it, heads south) -->
+          <line x1="95" y1="128" x2="95" y2="300" stroke="rgba(245,240,232,.16)" stroke-width="2"/>
+          <!-- Seneca St — short 45° diagonal, the Tara on it -->
+          <line x1="140" y1="82" x2="95" y2="128" stroke="rgba(245,240,232,.3)" stroke-width="3"/>
+          <!-- Mound St + east verticals (faint) -->
+          <line x1="55" y1="80" x2="55" y2="300" stroke="rgba(245,240,232,.08)" stroke-width="1.5"/>
+          <line x1="222" y1="196" x2="222" y2="300" stroke="rgba(245,240,232,.08)" stroke-width="1.5"/>
+          <line x1="246" y1="196" x2="246" y2="300" stroke="rgba(245,240,232,.07)" stroke-width="1.5"/>
+          <line x1="270" y1="196" x2="270" y2="300" stroke="rgba(245,240,232,.07)" stroke-width="1.5"/>
+          <!-- WATER: Intermediate Lake / millpond (NE) -->
+          <ellipse cx="332" cy="56" rx="64" ry="36" fill="#3d7a8a" opacity="0.5"/>
+          <circle cx="278" cy="82" r="3" fill="rgba(184,151,106,.5)"/>
+          <!-- Intermediate River — off the pond, crosses Bridge near top, winds S -->
+          <path d="M285,86 Q212,112 186,140 Q160,172 158,208 Q158,252 160,300" fill="none" stroke="#3d7a8a" stroke-width="13" stroke-linecap="round"/>
+          <path d="M285,86 Q212,112 186,140 Q160,172 158,208 Q158,252 160,300" fill="none" stroke="#5a9aaa" stroke-width="4.5" stroke-linecap="round" opacity="0.5"/>
+          <!-- current bridge (Bridge St over river) -->
+          <rect x="159" y="126" width="15" height="10" fill="rgba(245,240,232,.5)" rx="1"/>
+          <!-- OLD BRIDGE (Broad turns over it) -->
+          <rect x="147" y="205" width="13" height="9" fill="rgba(214,180,120,.55)" rx="1"/>
+          <text x="153" y="226" text-anchor="middle" fill="rgba(214,180,120,.7)" font-size="5.5" font-family="Arial" font-style="italic">old bridge</text>
+          <!-- POI dots -->
+          <circle cx="168" cy="172" r="3" fill="rgba(184,151,106,.6)"/>
+          <circle cx="184" cy="214" r="3" fill="rgba(184,151,106,.6)"/>
+          <circle cx="167" cy="234" r="5" fill="#b8976a" opacity="0.9"/><circle cx="167" cy="234" r="2.5" fill="#f5f0e8"/>
+          <circle cx="168" cy="262" r="3" fill="rgba(184,151,106,.5)"/>
+          <!-- LABELS -->
+          <text x="200" y="24" text-anchor="middle" fill="rgba(120,170,120,.5)" font-size="6" font-family="Arial">Richardi Park</text>
+          <text x="36" y="76" fill="rgba(245,240,232,.28)" font-size="6" font-family="Arial">DURHAM ST</text>
+          <text x="36" y="192" fill="rgba(245,240,232,.3)" font-size="6.5" font-family="Arial">W BROAD ST</text>
+          <text x="330" y="192" fill="rgba(245,240,232,.3)" font-size="6.5" font-family="Arial">E BROAD ST</text>
+          <text x="36" y="241" fill="rgba(245,240,232,.24)" font-size="6" font-family="Arial">W CAYUGA ST</text>
+          <text x="176" y="12" fill="rgba(245,240,232,.32)" font-size="6.5" font-family="Arial">N BRIDGE ST · M-88</text>
+          <text x="132" y="96" fill="rgba(245,240,232,.32)" font-size="6" font-family="Arial" transform="rotate(-45,132,96)">SENECA ST</text>
+          <text x="90" y="205" fill="rgba(245,240,232,.24)" font-size="6" font-family="Arial" transform="rotate(-90,90,205)">N GENESEE ST</text>
+          <text x="60" y="200" fill="rgba(245,240,232,.18)" font-size="5.5" font-family="Arial" transform="rotate(-90,60,200)">MOUND ST</text>
+          <text x="332" y="54" text-anchor="middle" fill="#7ab0c2" font-size="7.5" font-family="Arial" font-style="italic">Intermediate Lake</text>
+          <text x="150" y="185" fill="#7ab0c2" font-size="6.5" font-family="Arial" font-style="italic" transform="rotate(80,150,185)">Intermediate River</text>
+          <text x="160" y="296" text-anchor="middle" fill="rgba(122,176,194,.7)" font-size="5.5" font-family="Arial">↓ to Lake Bellaire</text>
+          <text x="167" y="228" text-anchor="middle" fill="#c8a77a" font-size="7" font-family="Arial" font-weight="bold">Short's Brewing</text>
+          <text x="176" y="172" fill="rgba(245,240,232,.4)" font-size="5.5" font-family="Arial">Toonie's</text>
+          <text x="192" y="215" fill="rgba(245,240,232,.38)" font-size="5.5" font-family="Arial">Spice &amp; Tea</text>
+          <text x="168" y="272" text-anchor="middle" fill="rgba(245,240,232,.38)" font-size="5.5" font-family="Arial">Corner Bistro</text>
+          <!-- THE TARA — on Seneca (midpoint ~117,105) -->
+          <circle cx="117" cy="105" r="16" fill="#b8976a" opacity="0.12"/>
+          <circle cx="117" cy="105" r="10" fill="#b8976a" opacity="0.25"/>
+          <circle cx="117" cy="105" r="6.5" fill="#c8a77a" opacity="0.85"/>
+          <circle cx="117" cy="105" r="3.2" fill="#f0e4d0"/>
+          <rect x="64" y="122" width="106" height="17" fill="#b8976a" rx="3"/>
+          <text x="117" y="134" text-anchor="middle" fill="#1a2e1e" font-size="7.5" font-family="Arial" font-weight="bold">THE TARA · 315 SENECA</text>
+          <!-- Compass + border -->
+          <text x="22" y="20" text-anchor="middle" fill="rgba(184,151,106,.8)" font-size="11" font-family="Arial" font-weight="bold">N</text>
+          <line x1="22" y1="23" x2="22" y2="36" stroke="rgba(184,151,106,.55)" stroke-width="1.5"/>
+          <polygon points="22,22 19,29 25,29" fill="rgba(184,151,106,.55)"/>
           <rect x="2" y="2" width="396" height="296" fill="none" stroke="rgba(184,151,106,.2)" stroke-width="1.5"/>
-
         </svg>
         <div style="padding:9px 16px;border-top:1px solid rgba(184,151,106,.18);display:flex;justify-content:space-between;align-items:center">
           <span style="font-size:10px;font-weight:300;color:rgba(245,240,232,.45);letter-spacing:.08em;font-family:'Josefin Sans',sans-serif">315 Seneca St · Downtown Bellaire</span>
