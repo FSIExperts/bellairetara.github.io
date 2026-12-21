@@ -325,6 +325,24 @@ footer{background:#111209;padding:64px 68px 40px}
   .soc-strip{flex-direction:column;align-items:flex-start;padding:40px 20px}
   footer{padding:44px 20px 30px}.ft-grid{grid-template-columns:1fr}.ft-bottom{flex-direction:column;align-items:flex-start}
 }
+
+/* SKI REPORT */
+.ski{position:absolute;top:92px;right:52px;z-index:5;width:262px;background:rgba(22,36,27,.74);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(170,182,194,.45);color:var(--cream);font-size:12px;display:none;opacity:0;animation:fIn .9s ease 1.2s forwards}
+.ski.on{display:block}
+.ski summary{list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:10px;padding:11px 14px 8px}
+.ski summary::-webkit-details-marker{display:none}
+.ski-t{font-family:'Cormorant Garamond',serif;font-size:19px;font-weight:600;letter-spacing:.08em;color:var(--cream)}
+.ski-up{font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--brass-light);margin-left:auto}
+.ski-line{display:none;font-size:11px;letter-spacing:.04em;color:var(--cream)}
+.ski-rows{padding:0 14px 10px}
+.ski-r{display:grid;grid-template-columns:1fr auto 44px;gap:8px;align-items:center;padding:6px 0;border-top:1px solid rgba(170,182,194,.22)}
+.ski-n{font-size:12px;letter-spacing:.03em}
+.ski-c{font-size:9px;letter-spacing:.14em;font-weight:500;padding:2px 7px;border:1px solid}
+.ski-c.o{color:#9fd8b4;border-color:#9fd8b4}.ski-c.x{color:#c9c9c9;border-color:#8a8f96}
+.ski-s{text-align:right;line-height:1.15}.ski-s b{font-weight:500;color:var(--brass-light)}.ski-s small{display:block;font-size:9px;opacity:.7}
+.ski-n small{display:block;font-size:10px;letter-spacing:.04em;color:var(--brass-light);opacity:.95;margin-top:1px}.ski-n small i{font-style:normal;opacity:.7}
+@media(max-width:880px){.ski{right:26px;top:84px}}
+@media(max-width:560px){.ski{left:14px;right:14px;top:66px;width:auto}.ski summary{padding:8px 12px}.ski:not([open]) .ski-t,.ski:not([open]) .ski-up{display:none}.ski:not([open]) .ski-line{display:block}}
 </style>
 <!-- Cloudflare Web Analytics --><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "f2aa7aeb5ed34069a260b564e5bdf888"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
@@ -366,6 +384,63 @@ footer{background:#111209;padding:64px 68px 40px}
 <!-- HERO -->
 <section class="hero">
   <div class="hero-bg" style="background:linear-gradient(to bottom, rgba(0,0,0,.45) 0%, rgba(0,0,0,.1) 20%, rgba(26,46,30,.0) 40%, rgba(26,46,30,.55) 65%, rgba(26,46,30,.93) 100%),var(--hero-img) center/cover no-repeat;animation:heroZ 18s ease-out forwards"></div>
+
+  <details class="ski" id="ski"><summary><span class="ski-t">Ski report</span><span class="ski-up"></span><span class="ski-line"></span></summary>
+    <div class="ski-rows"></div>
+  </details>
+  <script>(function(){
+var SKI_URL="https://tara-ski.laxintel.workers.dev/";
+var sp=new URLSearchParams(location.search);
+var q=sp.get('season');var mo=new Date().getMonth();
+var win=q?q==='winter':(mo>=11||mo<=2);
+var el=document.getElementById('ski');
+if(!win||!el||!window.fetch)return;
+var url=sp.get('ski')||SKI_URL;
+function num(v){return(typeof v==='number'&&isFinite(v))?Math.round(v*10)/10:null}
+function mk(tag,cls,txt){var e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e}
+function safeLink(u){return(typeof u==='string'&&/^https?:\/\//i.test(u))?u:null}
+function fail(){el.classList.remove('on')}
+function render(d){
+  if(!d||typeof d!=='object'||!Array.isArray(d.resorts))throw 0;
+  var t=Date.parse(d.updated);if(isNaN(t)||Date.now()-t>4*86400000)throw 0;
+  var rows=el.querySelector('.ski-rows');rows.textContent='';
+  var oN=0,oM=0,tO=0,tT=0,any=false;
+  d.resorts.forEach(function(r){
+    if(!r||typeof r.name!=='string'||!r.name)return;
+    any=true;
+    var open=(r.open===true||r.open===false)?r.open:null;
+    var to=num(r.trails_open),tt=num(r.trails_total),ns=num(r.new_snow_in),bs=num(r.base_in),lk=safeLink(r.link);
+    var row=mk('div','ski-r');
+    var n=mk('span','ski-n',r.name);
+    var sm=null;
+    if(to!=null&&tt!=null){sm=mk('small',null,to+' of '+tt+' trails open');tO+=to;tT+=tt}
+    else if(open!==null){sm=mk('small',null,open?'Open':'Closed')}
+    if(open!==null)oM++;if(open===true)oN++;
+    if(lk&&!(to!=null&&tt!=null)){if(!sm)sm=mk('small');if(sm.textContent){var i=mk('i',null,' \u00b7 ');sm.appendChild(i)}var a=mk('a',null,'see their report');a.href=lk;a.style.color='inherit';sm.appendChild(a)}
+    if(sm)n.appendChild(sm);
+    row.appendChild(n);
+    var c=mk('span',open===null?null:('ski-c '+(open?'o':'x')),open===null?null:(open?'OPEN':'CLOSED'));
+    row.appendChild(c);
+    var s=mk('span','ski-s');
+    if(ns!=null)s.appendChild(mk('b',null,ns+'\u2033'));
+    if(bs!=null)s.appendChild(mk('small',null,'base '+bs+'\u2033'));
+    row.appendChild(s);
+    rows.appendChild(row);
+  });
+  if(!any)throw 0;
+  var tm=new Date(t).toLocaleTimeString('en-US',{timeZone:'America/New_York',hour:'numeric',minute:'2-digit'}).replace(/\s/g,' ');
+  el.querySelector('.ski-up').textContent='Updated '+tm;
+  var line='Ski report';
+  if(oM>0)line+=' \u00b7 '+oN+' of '+oM+' open';
+  if(tT>0)line+=' \u00b7 '+tO+' of '+tT+' trails';
+  el.querySelector('.ski-line').textContent=line+' \u25be';
+  el.classList.add('on');
+  if(innerWidth>560)el.setAttribute('open','');
+}
+var ac=window.AbortController?new AbortController():null;
+var to=setTimeout(function(){if(ac)ac.abort();fail()},6000);
+fetch(url,ac?{signal:ac.signal,cache:'no-store'}:{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){clearTimeout(to);render(d)}).catch(function(){clearTimeout(to);fail()});
+})();</script>
   <div class="hero-content">
     <p class="hero-eyebrow">Bellaire, Michigan &nbsp;·&nbsp; Est. 1887</p>
     <h1 class="hero-title">Downtown.<br><em>On the River.</em><br>Yours.</h1>
